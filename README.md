@@ -14,5 +14,4 @@ npx skills add drogaprogramisty/public-skills -g -s stt   # one skill
 - `sub`
 - `srm`
 - `remind`
-- `new-cli`
 - `session-retro`
