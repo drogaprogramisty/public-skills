@@ -7,6 +7,8 @@ description: Add reminders to macOS Reminders.app using the `remind` CLI tool. U
 
 Adds a reminder to macOS Reminders.app (syncs to iPhone via iCloud). Only creates reminders; it does not list, edit or complete them.
 
+Source: https://github.com/drogaprogramisty/remind
+
 ## Basic usage
 
 ```bash
@@ -37,6 +39,6 @@ remind "..." -d friday --dry-run                 # preview, create nothing
 ## Tips
 
 - Prefer explicit ISO dates (`-d 2026-12-15 -t 14:30`) when converting the user's natural language: resolve "next Tuesday" or "in two weeks" yourself against today's date rather than relying on the relative keywords.
-- If the user names a list, run `remind --lists` first when unsure of the exact name (list names are case-sensitive and may be in Polish, e.g. the default list is "Przypomnienia").
+- If the user names a list, run `remind --lists` first when unsure of the exact name (list names are case-sensitive and follow the system language, e.g. the default list is "Przypomnienia" on a Polish Mac).
 - Several reminders → call `remind` once per reminder.
 - If it fails with an authorization error, the user must allow the terminal app under System Settings → Privacy & Security → Automation → Reminders.

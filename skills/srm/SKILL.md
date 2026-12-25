@@ -7,6 +7,8 @@ description: Remove silence from audio or video files using the `srm` CLI tool. 
 
 Removes silent sections from audio and video files using ffmpeg. Detects silence, cuts it out, and seamlessly joins the remaining audio.
 
+Source: https://github.com/drogaprogramisty/srm
+
 ## Basic usage
 
 ```bash
@@ -27,6 +29,7 @@ srm recording.mp3 -q           # quiet: only prints output path
 | `-m / --margin SECS` | `0.2` | Seconds of audio to keep on each side of a cut (natural feel) |
 | `-s / --min-silence SECS` | `0.5` | Minimum silence duration to remove (shorter silences kept) |
 | `-e / --edges-only` | off | Only remove silence at start and end, leave middle intact |
+| `--no-stt` | off | Skip `stt` word-gap detection and use the volume threshold (`-t`) instead; srm also falls back to it when `stt` is missing |
 | `-o OUTPUT` | same dir as input | Output file path or directory |
 | `-q` | off | Quiet: suppress all output except file path |
 
